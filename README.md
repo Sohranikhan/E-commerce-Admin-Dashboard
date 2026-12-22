@@ -1,82 +1,38 @@
-# E-Commerce Store Platform
+# E-Commerce Admin Dashboard — Next.js & Tailwind CSS
 
-**Create Your Store and Start Your Business Today 🥰**
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/E-commerce-Admin-Dashboard?style=social)](https://github.com/Sohranikhan/E-commerce-Admin-Dashboard/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/E-commerce-Admin-Dashboard?style=social)](https://github.com/Sohranikhan/E-commerce-Admin-Dashboard/network/members)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-Welcome to the **E-Commerce Store Platform**, a robust and user-friendly solution for building your own online store. Our platform provides all the tools you need to create, manage, and grow your e-commerce business with ease. With a beautiful design and powerful features, you can start selling your products online in no time.
+**Run your store from one dashboard — products, orders, customers and analytics.**
 
-## Table of Contents
+## 📖 Overview
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
+A modern **e-commerce admin dashboard built with Next.js, React and Tailwind CSS**. It gives store owners a fast, responsive panel for managing products, orders and customers, with clean charts-ready layouts and a component-based `src/` architecture.
 
-## Overview
+## ✨ Features
 
-The **E-Commerce Store Platform** is designed to help entrepreneurs create their dream online store. Whether you are just starting out or looking to migrate an existing business online, this platform offers a fully functional and customizable experience. From managing inventory to processing orders, everything is built with ease of use and scalability in mind.
+- Next.js dashboard with Tailwind CSS styling
+- Product, order and customer management screens
+- Responsive, sidebar-based admin layout
+- Component-driven src/ architecture for easy extension
 
-> **"We Provide A Fully Functional Platform to Create Your Dream E-Commerce Store For Your Online Business. You can Sell Your Products and Also Manage Your Store in Your Own Way 😃."**
-
-## Features
-
-- 🛍️ **Create Your Online Store**: Quickly set up a fully functional e-commerce store.
-- 🛒 **Manage Products**: Add, update, and organize your product listings with ease.
-- 📦 **Order Management**: Process orders and track sales effortlessly.
-- 🎨 **Customizable Design**: Tailwind CSS and Daisy UI provide beautiful design and customization options.
-- 💡 **Scalable Backend**: Built with **Node.js** and **MongoDB** for a scalable and reliable backend.
-- 🚀 **High Performance**: Powered by **Next.js** and **React.js** for a fast and responsive user experience.
-
-## Technologies Used
-
-- **Next.js**: For building a fast and SEO-friendly front-end.
-- **React.js**: For creating dynamic user interfaces.
-- **Node.js**: For handling server-side logic and APIs.
-- **MongoDB**: A NoSQL database for storing product and user data.
-- **Tailwind CSS**: For styling and responsive design.
-- **Daisy UI**: UI components that extend Tailwind CSS with beautiful designs.
-
-
-## Getting Started
-
-To get a local copy up and running, follow these steps:
-
-### Prerequisites
-
-- Node.js and npm installed on your machine.
-- MongoDB installed locally or a MongoDB Atlas account.
-
-### Installation
-
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/Sohranikhan/E-commerce-Admin-Dashboard.git
-
-Navigate to the project directory:
+## 🚀 Getting Started
 
 ```bash
-cd e-commerce-store-platform
-```
-### Install dependencies:
-```bash
+git clone https://github.com/Sohranikhan/E-commerce-Admin-Dashboard.git
+cd E-commerce-Admin-Dashboard
 npm install
-```
-### Set up environment variables:
-
-Create a .env file in the root directory and add your MongoDB connection string and other required variables:
-```bash
-MONGODB_URI=your-mongodb-connection-string
-NEXT_PUBLIC_API_URL=http://localhost:3000
-```
-### Start the development server:
-
-```bash
 npm run dev
 ```
-The server should be running on http://localhost:3000.
 
+## 🛠️ Tech Stack
+
+Built with **Next.js, React, JavaScript, Tailwind CSS**.
+
+## 🔍 Keywords
+
+e-commerce admin dashboard Next.js, React admin panel Tailwind, store management dashboard, Next.js dashboard template.
+
+---
+
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
